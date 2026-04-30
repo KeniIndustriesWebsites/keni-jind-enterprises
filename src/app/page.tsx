@@ -1,65 +1,164 @@
-import Image from "next/image";
+import Link from "next/link";
+import { ProductCard } from "@/components/product-card";
+import { products } from "@/lib/products";
+import { site } from "@/lib/site";
 
-export default function Home() {
+const stats = [
+  { value: "88T – 1600T", label: "Tonnage Range" },
+  { value: "12+", label: "Machine Models" },
+  { value: "Pan-India", label: "Supply Coverage" },
+  { value: "Since 2017", label: "Trusted Trader" },
+];
+
+const capabilities = [
+  {
+    title: "Cold Chamber Machines",
+    description:
+      "High-pressure cold chamber die casting machines from 88T to 1600T for aluminium alloys — automotive, transformer, motor, and structural castings.",
+  },
+  {
+    title: "Hot Chamber & Brass",
+    description:
+      "Brass gravity casting and hot chamber machines for valves, sanitaryware, gas stove components, and small zinc alloy parts.",
+  },
+  {
+    title: "Application Guidance",
+    description:
+      "We help match machine tonnage to your part geometry, alloy, and shot weight — backed by trader expertise across diverse Indian manufacturing sectors.",
+  },
+];
+
+export default function HomePage() {
+  const featured = products.slice(0, 6);
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <>
+      <section className="relative overflow-hidden bg-[#0f172a] text-white">
+        <div className="absolute inset-0 opacity-[0.06]">
+          <div className="h-full w-full bg-[radial-gradient(circle_at_30%_20%,#c8102e_0%,transparent_40%),radial-gradient(circle_at_70%_80%,#475569_0%,transparent_50%)]" />
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+        <div className="relative mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8 lg:py-32">
+          <div className="max-w-3xl">
+            <span className="inline-flex items-center rounded border border-[#c8102e]/40 bg-[#c8102e]/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#fda4af]">
+              Die Casting Machinery — Trading
+            </span>
+            <h1 className="mt-6 font-display text-4xl font-bold leading-[1.1] tracking-tight sm:text-5xl lg:text-6xl">
+              Industrial die casting machines,{" "}
+              <span className="text-[#c8102e]">delivered across India.</span>
+            </h1>
+            <p className="mt-6 max-w-2xl text-lg text-slate-300">
+              {site.name} supplies high-pressure cold chamber, hot chamber, and
+              brass gravity die casting machines from 88T to 1600T — built for
+              automotive, lighting, motor, and hardware manufacturing.
+            </p>
+            <div className="mt-10 flex flex-wrap gap-4">
+              <Link
+                href="/products"
+                className="inline-flex h-12 items-center rounded bg-[#c8102e] px-6 text-sm font-semibold text-white hover:bg-[#a00d24] transition-colors"
+              >
+                View Products
+              </Link>
+              <Link
+                href="/contact"
+                className="inline-flex h-12 items-center rounded border border-slate-700 bg-white/5 px-6 text-sm font-semibold text-white hover:bg-white/10 transition-colors"
+              >
+                Request a Quote
+              </Link>
+            </div>
+          </div>
+
+          <dl className="mt-16 grid grid-cols-2 gap-6 border-t border-slate-800 pt-10 sm:grid-cols-4">
+            {stats.map((s) => (
+              <div key={s.label}>
+                <dt className="text-xs font-semibold uppercase tracking-wider text-slate-500">
+                  {s.label}
+                </dt>
+                <dd className="mt-1 font-display text-2xl font-bold text-white sm:text-3xl">
+                  {s.value}
+                </dd>
+              </div>
+            ))}
+          </dl>
         </div>
-      </main>
-    </div>
+      </section>
+
+      <section className="border-b border-slate-200 bg-white">
+        <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
+          <div className="max-w-2xl">
+            <h2 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">
+              What we supply
+            </h2>
+            <p className="mt-4 text-base text-slate-600">
+              A complete range of die casting machinery sourced for Indian
+              foundries and component manufacturers.
+            </p>
+          </div>
+          <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
+            {capabilities.map((c) => (
+              <div
+                key={c.title}
+                className="rounded border border-slate-200 bg-slate-50 p-6"
+              >
+                <h3 className="font-display text-xl font-bold text-slate-900">
+                  {c.title}
+                </h3>
+                <p className="mt-3 text-sm leading-relaxed text-slate-600">
+                  {c.description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-slate-50">
+        <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div className="max-w-2xl">
+              <h2 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">
+                Featured machines
+              </h2>
+              <p className="mt-4 text-base text-slate-600">
+                A selection from our catalogue. Browse the full range of cold
+                chamber, hot chamber, and brass casting machines.
+              </p>
+            </div>
+            <Link
+              href="/products"
+              className="inline-flex h-10 items-center rounded border border-slate-300 bg-white px-4 text-sm font-semibold text-slate-900 hover:bg-slate-100 transition-colors"
+            >
+              View all products →
+            </Link>
+          </div>
+          <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {featured.map((p) => (
+              <ProductCard key={p.slug} product={p} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-[#0f172a] text-white">
+        <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
+          <div className="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
+            <div className="max-w-2xl">
+              <h2 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">
+                Need a quote or technical guidance?
+              </h2>
+              <p className="mt-3 text-base text-slate-300">
+                Reach out with your part requirements, alloy, and target output —
+                we will help you size the right machine.
+              </p>
+            </div>
+            <Link
+              href="/contact"
+              className="inline-flex h-12 shrink-0 items-center rounded bg-[#c8102e] px-6 text-sm font-semibold text-white hover:bg-[#a00d24] transition-colors"
+            >
+              Contact Jind Enterprises
+            </Link>
+          </div>
+        </div>
+      </section>
+    </>
   );
 }
