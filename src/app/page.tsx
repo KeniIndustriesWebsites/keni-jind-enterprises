@@ -4,8 +4,8 @@ import { products } from "@/lib/products";
 import { site } from "@/lib/site";
 
 const stats = [
-  { value: "88T – 1600T", label: "Tonnage Range" },
-  { value: "12+", label: "Machine Models" },
+  { value: "120T – 400T", label: "Tonnage Range" },
+  { value: "15+", label: "Machine Models" },
   { value: "Pan-India", label: "Supply Coverage" },
   { value: "Since 2017", label: "Trusted Trader" },
 ];
@@ -14,17 +14,17 @@ const capabilities = [
   {
     title: "Cold Chamber Machines",
     description:
-      "High-pressure cold chamber die casting machines from 88T to 1600T for aluminium alloys — automotive, transformer, motor, and structural castings.",
+      "High-pressure cold chamber pressure die casting machines from 120T to 400T for aluminium alloys — automotive, home appliance, and industrial castings. RM80, RM120, RM250, RM400 models.",
   },
   {
-    title: "Hot Chamber & Brass",
+    title: "Hot Chamber for Zinc",
     description:
-      "Brass gravity casting and hot chamber machines for valves, sanitaryware, gas stove components, and small zinc alloy parts.",
+      "120-ton hot chamber zinc die casting machines for automotive small parts, electronics housings, and metal pouring applications.",
   },
   {
-    title: "Application Guidance",
+    title: "Hydraulic & Used",
     description:
-      "We help match machine tonnage to your part geometry, alloy, and shot weight — backed by trader expertise across diverse Indian manufacturing sectors.",
+      "Hydraulic pressure machines (80–200T variable locking) and refurbished 120-ton machines — flexible options across new, semi-automatic, and pre-owned inventory.",
   },
 ];
 
@@ -47,9 +47,10 @@ export default function HomePage() {
               <span className="text-[#c8102e]">delivered across India.</span>
             </h1>
             <p className="mt-6 max-w-2xl text-lg text-slate-300">
-              {site.name} supplies high-pressure cold chamber, hot chamber, and
-              brass gravity die casting machines from 88T to 1600T — built for
-              automotive, lighting, motor, and hardware manufacturing.
+              {site.name} supplies hydraulic pressure die casting machines from
+              120T to 400T — cold chamber, hot chamber for zinc, and refurbished
+              units for automotive, home appliance, and general industrial
+              manufacturing.
             </p>
             <div className="mt-10 flex flex-wrap gap-4">
               <Link
@@ -119,8 +120,8 @@ export default function HomePage() {
                 Featured machines
               </h2>
               <p className="mt-4 text-base text-slate-600">
-                A selection from our catalogue. Browse the full range of cold
-                chamber, hot chamber, and brass casting machines.
+                A selection from our catalogue — RM-series automatic, hydraulic,
+                and used pressure die casting machines from 120T to 400T.
               </p>
             </div>
             <Link

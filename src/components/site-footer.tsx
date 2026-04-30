@@ -23,8 +23,9 @@ export function SiteFooter() {
               </span>
             </div>
             <p className="mt-4 text-sm leading-relaxed text-slate-400">
-              Trading of die casting machinery — cold chamber, hot chamber, and
-              brass casting machines for the Indian manufacturing industry.
+              Trading of die casting machinery — cold chamber, hot chamber,
+              hydraulic, and used pressure die casting machines for the Indian
+              manufacturing industry.
             </p>
             <p className="mt-4 text-xs text-slate-500">
               GSTIN: {site.gstin}

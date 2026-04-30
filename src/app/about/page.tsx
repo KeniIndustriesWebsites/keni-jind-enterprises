@@ -37,7 +37,8 @@ export default function AboutPage() {
           <p className="mt-4 max-w-3xl text-base text-slate-300">
             A Haryana-based partnership firm trading in die casting machinery —
             connecting Indian manufacturers with the right cold chamber, hot
-            chamber, and brass casting equipment for their production needs.
+            chamber, hydraulic, and used pressure die casting equipment for
+            their production needs.
           </p>
         </div>
       </section>
@@ -60,18 +61,18 @@ export default function AboutPage() {
                   manufacturers across India.
                 </p>
                 <p>
-                  Our catalogue covers the full working range used by the Indian
-                  industry — from 88-ton machines for faucet handles and
-                  sanitaryware components, all the way up to 1600-ton machines
-                  for power transformer accessories and large structural
-                  aluminium castings.
+                  Our catalogue covers the working range used by Indian
+                  industry — from 120-ton automatic and hydraulic machines for
+                  small precision aluminium and zinc parts, up to 400-ton
+                  cold-chamber RM-series machines (RM80, RM120, RM250, RM400)
+                  for heavier industrial castings.
                 </p>
                 <p>
-                  We work with automotive component makers, motor manufacturers,
-                  LED lighting producers, hardware and sanitaryware foundries,
-                  cookware brands, and firefighting equipment manufacturers —
-                  helping each of them choose machines that match their alloy,
-                  shot weight, and production volume.
+                  We work with automotive component makers, home-appliance
+                  manufacturers, electronics housing producers, and general
+                  industrial foundries — helping each of them choose machines
+                  that match their alloy, shot weight, and production volume.
+                  Both new and refurbished options are available.
                 </p>
               </div>
             </div>

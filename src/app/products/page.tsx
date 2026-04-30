@@ -20,9 +20,9 @@ export default function ProductsPage() {
             Die Casting Machines
           </h1>
           <p className="mt-4 max-w-2xl text-base text-slate-300">
-            A complete range of cold chamber, hot chamber, and brass gravity
-            casting machines — sized from 88T up to 1600T for diverse Indian
-            manufacturing applications.
+            Cold chamber, hot chamber, hydraulic, and used pressure die casting
+            machines from 120T to 400T — RM80, RM120, RM250, RM400 series for
+            Indian manufacturing applications.
           </p>
           <div className="mt-8 flex flex-wrap gap-2">
             {productCategories.map((cat) => (
@@ -47,12 +47,12 @@ export default function ProductsPage() {
 
           <div className="mt-12 rounded border border-slate-200 bg-white p-6 sm:p-8">
             <h2 className="font-display text-xl font-bold text-slate-900">
-              Looking for a specific tonnage or alloy?
+              Looking for a specific tonnage or model?
             </h2>
             <p className="mt-2 text-sm text-slate-600">
-              We supply additional models on request — magnesium die casting,
-              motor rotor casting, low-pressure machines, and peripheral
-              equipment. Reach out with your part details.
+              We supply additional configurations on request — auto ladlers, auto
+              sprayers, auto extractors, PLC panels, safety shutters, and
+              accumulator upgrades. Reach out with your part details.
             </p>
             <a
               href="/contact"

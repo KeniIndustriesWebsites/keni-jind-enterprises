@@ -21,6 +21,11 @@ export function ProductCard({ product }: { product: Product }) {
         <span className="absolute left-3 top-3 inline-flex items-center rounded bg-[#0f172a] px-2 py-1 text-xs font-semibold text-white">
           {product.tonnage}
         </span>
+        {product.model ? (
+          <span className="absolute right-3 top-3 inline-flex items-center rounded bg-white px-2 py-1 text-xs font-semibold text-slate-900 shadow-sm">
+            {product.model}
+          </span>
+        ) : null}
       </div>
       <div className="flex flex-1 flex-col p-5">
         <span className="text-xs font-semibold uppercase tracking-wider text-[#c8102e]">
@@ -42,6 +47,16 @@ export function ProductCard({ product }: { product: Product }) {
             </span>
           ))}
         </div>
+        {product.price ? (
+          <div className="mt-5 border-t border-slate-100 pt-4">
+            <span className="text-xs font-medium uppercase tracking-wider text-slate-500">
+              Indicative Price
+            </span>
+            <p className="font-display text-base font-bold text-slate-900">
+              {product.price}
+            </p>
+          </div>
+        ) : null}
       </div>
     </article>
   );
