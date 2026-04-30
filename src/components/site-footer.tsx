@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { site } from "@/lib/site";
 
@@ -7,9 +8,15 @@ export function SiteFooter() {
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-3">
           <div>
-            <div className="flex items-center gap-2">
-              <span className="flex h-8 w-8 items-center justify-center rounded bg-[#c8102e] text-white font-display font-bold">
-                J
+            <div className="flex items-center gap-2.5">
+              <span className="flex h-10 w-10 items-center justify-center rounded bg-white p-1">
+                <Image
+                  src="/jindenterprise.png"
+                  alt={`${site.name} logo`}
+                  width={40}
+                  height={40}
+                  className="h-full w-full object-contain"
+                />
               </span>
               <span className="font-display text-lg font-bold tracking-tight text-white">
                 {site.name}
