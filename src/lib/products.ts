@@ -115,25 +115,7 @@ export const products: Product[] = [
       { label: "Tie Bar Spacing", value: "428 × 428 mm" },
       { label: "Machine Weight", value: "4.6 Ton" },
     ],
-    image: "",
-  },
-  {
-    slug: "120t-used-pressure",
-    name: "120 Ton Used Pressure Die Casting Machine",
-    tonnage: "120 Ton",
-    category: "Used Machines",
-    price: "Approx. ₹9,00,000 / Piece",
-    applications: ["Aluminium die casting", "Cost-effective entry capacity"],
-    description:
-      "Refurbished 120-ton aluminium pressure die casting machine, three-phase, ideal for buyers looking for a cost-effective entry into die casting capacity with proven performance.",
-    specs: [
-      { label: "Type of Machine", value: "Used Die Casting Machine" },
-      { label: "Phase", value: "Three Phase" },
-      { label: "Material", value: "Aluminium" },
-      { label: "Locking Force", value: "120 Ton" },
-      { label: "Country of Origin", value: "Made in India" },
-    ],
-    image: "",
+    image: "https://5.imimg.com/data5/SELLER/Default/2024/1/381738536/BN/PX/XZ/6466527/120-ton-horizontal-cold-chamber-pressure-die-casting-machine.jpeg",
   },
   {
     slug: "180t-pressure-die-cast",
