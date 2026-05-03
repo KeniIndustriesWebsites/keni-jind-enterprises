@@ -4,9 +4,8 @@ export const site = {
   legalName: "JIND ENTERPRISES",
   gstin: "06AAJFJ9135A1ZK",
   partners: ["Parveen Kumar", "Kapil Dev"],
-  email: "info@jindenterprises.com",
-  phone: "+91-XXXXX-XXXXX",
-  whatsapp: "+91-XXXXX-XXXXX",
+  email: "enterprisesjind@gmail.com",
+  phone: "+91-8284946462, +91-8264349862",
   address: {
     line1: "Bhiwani Road",
     city: "Jind",
